@@ -1,0 +1,43 @@
+# /* --- General Config --- */
+
+[shell]
+avatar_path = "~/.face/pfp.jpg"
+clipboard_confirm_clear_history = false
+clipboard_history_max_entries = 10
+font_family = "JetBrains Mono ExtraBold"
+password_style = "random"
+polkit_agent = true
+show_close_buttons = false
+circular_avatar = false
+
+# /* --- Screenshot Config --- */
+
+[shell.screenshot]
+directory = "~/Pictures/Screenshots"
+filename_pattern = "Screenshot-%Y-%m-%d_%H:%M"
+show_cursor = false
+append_mode_suffix = false
+
+# /* --- Panel Config --- */
+
+[shell.panel]
+clipboard_placement = "attached"
+launcher_placement = "attached"
+launcher_position = "auto"
+
+# /* --- Launcher Config --- */
+
+[shell.launcher]
+app_grid = false
+categories = false
+compact = true
+fetch_exchange_rates = false
+layout = "simple"
+show_icons = true
+track_usage = false
+width = 750
+
+# /* --- Calculator Provider --- */
+
+[shell.launcher.providers.calculator]
+global = false

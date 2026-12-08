@@ -1,0 +1,22 @@
+# /* --- Theming Config --- */
+
+[theme]
+mode = "auto"
+source = "wallpaper"
+pure_black_dark = true
+wallpaper_scheme = "vibrant"
+
+# /* --- Theme Templates --- */
+
+[theme.templates]
+builtin_ids = ["btop", "gtk3", "gtk4", "hyprland", "kitty", "luciole"]
+
+# /* --- Wallpapers Config --- */
+
+[wallpaper]
+directory = "~/Pictures/wallpapers"
+per_monitor_directories = true
+fill_mode = "fit"
+transition = ["melt"]
+transition_duration = 1500.0
+transition_on_startup = false

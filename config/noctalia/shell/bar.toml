@@ -1,0 +1,80 @@
+# /* --- Bar Config --- */
+
+[bar]
+order = ["default"]
+
+# /* --- Default Bar Settings --- */
+
+[bar.default]
+background_opacity = 0.45
+capsule = true
+capsule_radius = 5
+capsule_thickness = 0.65
+font_family = "JetBrains Mono ExtraBold"
+margin_ends = 100
+scale = 1.1
+thickness = 35
+
+start = ["workspaces", "media"]
+center = ["clock"]
+end = ["nightlight", "caffeine", "volume", "battery", "cpu", "ram", "network", "bluetooth", "control-center"]
+
+# /* --- Widget Appearance Overrides --- */
+
+[widget.active_window]
+display = "text_only"
+font_scale = 0.95
+
+[widget.battery]
+font_scale = 0.95
+show_label = true
+
+[widget.bluetooth]
+font_scale = 0.95
+show_label = true
+
+[widget.brightness]
+show_label = false
+
+[widget.caffeine]
+font_scale = 0.95
+
+[widget.clock]
+font_scale = 0.95
+format = {:%A, %B %d • %I:%M %p}
+
+[widget.control-center]
+glyph = "navigation-filled"
+
+[widget.cpu]
+font_scale = 0.95
+
+[widget.media]
+font_scale = 0.95
+hide_album_art = true
+hide_when_idle = true
+hide_when_no_media = true
+max_length = 200
+min_length = 100
+scale = 1.0
+title_scroll = "always"
+
+[widget.network]
+font_scale = 0.95
+show_label = true
+show_vpn_label = true
+
+[widget.nightlight]
+font_scale = 0.95
+
+[widget.ram]
+font_scale = 0.95
+
+[widget.volume]
+font_scale = 0.95
+show_label = true
+
+[widget.workspaces]
+active_pill_size = 2.5
+inactive_pill_size = 1.5
+scale = 1.2
