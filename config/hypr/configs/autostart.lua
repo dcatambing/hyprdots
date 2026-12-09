@@ -13,9 +13,6 @@ hl.on("hyprland.start", function()
     -- DESKTOP SHELL
     hl.exec_cmd("noctalia --daemon")
 
-    -- DISPLAY CONFIGURATION
-    hl.exec_cmd("shikane")
-
     -- POLKIT AUTHENTICATION AGENT
     hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
 
