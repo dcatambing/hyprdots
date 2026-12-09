@@ -3,24 +3,6 @@
 -- =========================================
 
 hl.config({
-    -- DECORATION
-    decoration = {
-        rounding = 8,
-
-        blur = {
-            enabled = true,
-            size = 5,
-            passes = 2,
-        },
-    },
-
-    -- GENERAL
-    general = {
-        border_size = 2,
-        gaps_in = 5,
-        gaps_out = 8,
-        layout = "dwindle",
-    },
 
     -- ECOSYSTEM
     ecosystem = {
