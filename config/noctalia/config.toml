@@ -1,0 +1,9 @@
+# /* --- Noctalia Main Config --- */
+
+[include]
+autoload = false
+
+files = [
+    "shell/",
+    "system.toml"
+]
