@@ -1,6 +1,4 @@
--- =========================================
--- STYLING & ANIMATIONS
--- =========================================
+-- /* --- Styling & Animations --- */
 
 hl.config({
     -- DECORATION
@@ -23,9 +21,7 @@ hl.config({
     },
 })
 
--- =========================================
--- CUSTOM ANIMATION CURVES
--- =========================================
+-- /* --- Custom Animation Curves --- */
 
 hl.curve("elasticPop", {
     type = "bezier",
@@ -59,9 +55,7 @@ hl.curve("linear", {
     },
 })
 
--- =========================================
--- WINDOW ANIMATIONS
--- =========================================
+-- /* --- Window Animations --- */
 
 hl.animation({
     leaf = "windows",
@@ -97,9 +91,7 @@ hl.animation({
     style = "slide",
 })
 
--- =========================================
--- BORDERS & FADES
--- =========================================
+-- /* --- Borders & Fades --- */
 
 hl.animation({
     leaf = "border",
@@ -115,9 +107,7 @@ hl.animation({
     bezier = "hyperSnap",
 })
 
--- =========================================
--- WORKSPACES
--- =========================================
+-- /* --- Workspaces --- */
 
 hl.animation({
     leaf = "workspaces",
@@ -127,9 +117,7 @@ hl.animation({
     style = "slidevert",
 })
 
--- =========================================
--- SPECIAL WORKSPACE
--- =========================================
+-- /* --- Special Workspace --- */
 
 hl.animation({
     leaf = "specialWorkspace",

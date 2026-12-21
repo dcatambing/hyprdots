@@ -1,6 +1,4 @@
--- =========================================
--- MISC, DECORATION & RENDER SETTINGS
--- =========================================
+-- /* --- Misc, Decoration & Render Settings --- */
 
 hl.config({
 

@@ -1,12 +1,8 @@
--- =========================================
--- KEYBIND CONFIGURATION
--- =========================================
+-- /* --- Keybind Configuration --- */
 
 local mainMod = "SUPER"
 
--- =========================================
--- CORE APPLICATIONS
--- =========================================
+-- /* --- Core Applications --- */
 
 -- Terminal
 hl.bind(mainMod .. " + T",
@@ -24,9 +20,7 @@ hl.bind(mainMod .. " + F",
 hl.bind(mainMod .. " + SHIFT + C",
     hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 
--- =========================================
--- WINDOW MANAGEMENT
--- =========================================
+-- /* --- Window Management --- */
 
 -- Close Window
 hl.bind(mainMod .. " + C",
@@ -46,9 +40,7 @@ hl.bind(mainMod .. " + mouse:273",
     hl.dsp.window.resize(),
     { mouse = true })
 
--- =========================================
--- FOCUS MANAGEMENT
--- =========================================
+-- /* --- Focus Management --- */
 
 hl.bind(mainMod .. " + H",
     hl.dsp.focus({ direction = "left" }))
@@ -63,9 +55,7 @@ hl.bind(mainMod .. " + J",
     hl.dsp.focus({ direction = "down" }))
 
 
--- =========================================
--- WINDOW MOVEMENT
--- =========================================
+-- /* --- Window Movement --- */
 
 hl.bind(mainMod .. " + SHIFT + H",
     hl.dsp.window.move({ direction = "left" }))
@@ -79,9 +69,7 @@ hl.bind(mainMod .. " + SHIFT + K",
 hl.bind(mainMod .. " + SHIFT + J",
     hl.dsp.window.move({ direction = "down" }))
 
--- =========================================
--- WORKSPACE MANAGEMENT (1-10)
--- =========================================
+-- /* --- Workspace Management (1-10) --- */
 
 for i = 1, 10 do
     local key = i == 10 and "0" or tostring(i)
@@ -96,9 +84,7 @@ for i = 1, 10 do
         hl.dsp.window.move({ workspace = workspace }))
 end
 
--- =========================================
--- SPECIAL WORKSPACE / SCRATCHPAD
--- =========================================
+-- /* --- Special Workspace / Scratchpad --- */
 
 -- Toggle Scratchpad
 hl.bind(mainMod .. " + S",
@@ -108,17 +94,13 @@ hl.bind(mainMod .. " + S",
 hl.bind(mainMod .. " + SHIFT + S",
     hl.dsp.window.move({ workspace = "special:magic" }))
 
--- =========================================
--- SYSTEM & SESSION
--- =========================================
+-- /* --- System & Session --- */
 
 -- Session Menu
 hl.bind(mainMod .. " + SHIFT + E",
     hl.dsp.exec_cmd("noctalia msg panel-toggle session"))
 
--- =========================================
--- AUDIO CONTROLS
--- =========================================
+-- /* --- Audio Controls --- */
 
 -- Volume Up
 hl.bind("XF86AudioRaiseVolume",
@@ -140,9 +122,7 @@ hl.bind("XF86AudioMicMute",
     hl.dsp.exec_cmd("wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle"),
     { repeating = true, locked = true })
 
--- =========================================
--- BRIGHTNESS CONTROLS
--- =========================================
+-- /* --- Brightness Controls --- */
 
 -- Brightness Up
 hl.bind("XF86MonBrightnessUp",

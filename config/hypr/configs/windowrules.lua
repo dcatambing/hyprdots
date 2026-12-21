@@ -1,10 +1,6 @@
--- =========================================
--- WINDOW & WORKSPACE RULES
--- =========================================
+-- /* --- Window & Workspace Rules --- */
 
--- =========================================
--- Universal rules
--- =========================================
+-- /* --- Universal Rules --- */
 
 -- Prevent applications from triggering maximize events.
 hl.window_rule({
@@ -40,9 +36,7 @@ hl.window_rule({
     center = true,
 })
 
--- =========================================
--- Firefox
--- =========================================
+-- /* --- Firefox --- */
 
 -- Disable blur and shadows.
 hl.window_rule({
@@ -88,9 +82,7 @@ hl.window_rule({
 })
 
 
--- =========================================
--- Media applications
--- =========================================
+-- /* --- Media Applications --- */
 
 -- Image viewer.
 hl.window_rule({
@@ -114,9 +106,7 @@ hl.window_rule({
 })
 
 
--- =========================================
--- File dialogs
--- =========================================
+-- /* --- File Dialogs --- */
 
 -- GTK file picker portal.
 hl.window_rule({

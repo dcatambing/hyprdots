@@ -1,6 +1,4 @@
--- =========================================
--- INPUT & DEVICE CONFIGURATION
--- =========================================
+-- /* --- Input & Device Configuration --- */
 
 hl.config({
 
@@ -19,9 +17,7 @@ hl.config({
     },
 })
 
--- =========================================
--- TRACKPAD GESTURES
--- =========================================
+-- /* --- Trackpad Gestures --- */
 
 -- Three-Finger Horizontal Workspace Switching
 hl.gesture({
@@ -30,9 +26,7 @@ hl.gesture({
     action = "workspace",
 })
 
--- =========================================
--- PER-DEVICE CONFIGURATION
--- =========================================
+-- /* --- Per-Device Configuration --- */
 
 -- Gaming / External Mouse
 hl.device({

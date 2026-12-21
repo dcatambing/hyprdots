@@ -1,6 +1,4 @@
--- =========================================
--- HYPRLAND MAIN CONFIGURATION
--- =========================================
+-- /* --- Hyprland Main Configuration --- */
 
 -- 01. THEME & COLOR PALETTE
 require("noctalia").apply_theme()

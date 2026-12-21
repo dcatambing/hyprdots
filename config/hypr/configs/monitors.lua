@@ -1,6 +1,4 @@
--- =========================================================
--- MONITOR CONFIGURATION
--- =========================================================
+-- /* --- Monitor Configuration --- */
 
 local CONFIG = {
     laptop_mode   = "1920x1200@60",
@@ -13,9 +11,7 @@ local CONFIG = {
     keep_laptop_on_if_alone = true,
 }
 
--- =========================================================
--- STATE
--- =========================================================
+-- /* --- State --- */
 
 local function read_lid_closed()
     local f = io.popen("cat /proc/acpi/button/lid/*/state 2>/dev/null")
@@ -28,9 +24,7 @@ end
 local lid_closed = read_lid_closed()
 local last_signature = nil
 
--- =========================================================
--- MONITOR MANAGEMENT
--- =========================================================
+-- /* --- Monitor Management --- */
 
 local function apply(force)
     local ok, err = pcall(function()
@@ -80,9 +74,7 @@ local function apply(force)
     if not ok then print("[monitors] ERROR: " .. tostring(err)) end
 end
 
--- =========================================================
--- EVENTS
--- =========================================================
+-- /* --- Events --- */
 
 apply(true)
 
