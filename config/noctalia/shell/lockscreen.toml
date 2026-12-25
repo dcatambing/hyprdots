@@ -1,0 +1,5 @@
+# /* --- Lockscreen Config --- */
+
+[lockscreen]
+blur_intensity = 0.35
+transition = ["zoom"]

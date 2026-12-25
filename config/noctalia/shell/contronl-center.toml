@@ -1,0 +1,8 @@
+# /* --- Control Center Config --- */
+
+[control_center]
+show_session_button = false
+show_shortcut_labels = false
+
+[control_center.calendar]
+show_events_card = false

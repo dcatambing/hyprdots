@@ -1,0 +1,35 @@
+# /* --- Shell Config --- */
+
+[shell]
+avatar_path = "~/.face/pfp.jpg"
+circular_avatar = false
+clipboard_confirm_clear_history = false
+clipboard_history_max_entries = 10
+date_format = "{:%b %-d, %Y}"
+font_family = "JetBrains Mono ExtraBold"
+password_style = "random"
+polkit_agent = true
+show_close_buttons = false
+time_format = "{:%-I:%M %p}"
+
+# /* --- Panel Config --- */
+
+[shell.panel]
+clipboard_placement = "floating"
+launcher_placement = "floating"
+launcher_position = "center"
+transparency_mode = "glass"
+
+
+# /* --- Screenshot Config --- */
+
+[shell.screenshot]
+directory = "~/Pictures/Screenshots"
+filename_pattern = "Screenshot-%Y-%m-%d_%H:%M"
+show_cursor = false
+append_mode_suffix = false
+
+# /* --- Location Config --- */
+
+[location]
+auto_locate = true

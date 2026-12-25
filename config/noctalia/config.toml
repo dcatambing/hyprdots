@@ -4,6 +4,7 @@
 autoload = false
 
 files = [
+    "system/",
     "shell/",
-    "system.toml"
+    "appearance/",
 ]

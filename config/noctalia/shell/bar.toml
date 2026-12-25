@@ -6,6 +6,10 @@ order = ["default"]
 # /* --- Default Bar Settings --- */
 
 [bar.default]
+start = ["workspaces", "media"]
+center = ["clock"]
+end = ["nightlight", "caffeine", "volume", "battery", "cpu", "ram", "network", "bluetooth", "control-center"]
+
 background_opacity = 0.45
 capsule = true
 capsule_radius = 5
@@ -14,10 +18,6 @@ font_family = "JetBrains Mono ExtraBold"
 margin_ends = 100
 scale = 1.1
 thickness = 35
-
-start = ["workspaces", "media"]
-center = ["clock"]
-end = ["nightlight", "caffeine", "volume", "battery", "cpu", "ram", "network", "bluetooth", "control-center"]
 
 # /* --- Widget Appearance Overrides --- */
 
@@ -41,7 +41,7 @@ font_scale = 0.95
 
 [widget.clock]
 font_scale = 0.95
-format = "{:%A, %B %d • %I:%M:%p}"
+format = "{:%A, %B %d ✦ %I:%M:%p}"
 
 [widget.control-center]
 glyph = "navigation-filled"

@@ -1,0 +1,16 @@
+# /* --- Launcher Config --- */
+
+[shell.launcher]
+app_grid = false
+categories = false
+compact = true
+fetch_exchange_rates = false
+layout = "simple"
+show_icons = true
+track_usage = false
+width = 750
+
+# /* --- Calculator Provider --- */
+
+[shell.launcher.providers.calculator]
+global = false

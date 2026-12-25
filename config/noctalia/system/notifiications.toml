@@ -1,0 +1,13 @@
+# /* --- Notification Config --- */
+
+[notification]
+background_opacity = 0.45
+keep_dismissed_in_history = false
+position = "top_center"
+show_actions = false
+
+# /* --- OSD Config --- */
+
+[osd]
+background_opacity = 0.45
+hide_delay_ms = 1000
