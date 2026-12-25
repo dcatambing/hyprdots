@@ -11,7 +11,4 @@ hl.on("hyprland.start", function()
     -- /* --- Desktop Shell --- */
     hl.exec_cmd("noctalia --daemon")
 
-    -- /* --- Polkit Authentication Agent --- */
-    hl.exec_cmd("/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1")
-
 end)
