@@ -18,6 +18,8 @@ time_format = "{:%-I:%M %p}"
 clipboard_placement = "floating"
 launcher_placement = "floating"
 launcher_position = "center"
+session_placement = "floating"
+session_position = "center"
 transparency_mode = "glass"
 
 

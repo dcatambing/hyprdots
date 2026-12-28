@@ -3,7 +3,7 @@
 [wallpaper]
 directory = "~/Pictures/wallpapers"
 fill_mode = "crop"
-per_monitor_directories = true
+per_monitor_directories = false
 transition = ["zoom"]
 transition_duration = 1500.0
 transition_on_startup = false
